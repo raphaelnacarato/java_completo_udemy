@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="NewWizardAction">
+		<item key="NewWizardSelectionPage.STORE_SELECTED_ID" value="org.eclipse.jdt.ui.wizards.JavaProjectWizard"/>
+		<list key="NewWizardSelectionPage.STORE_EXPANDED_CATEGORIES_ID">
+		</list>
+	</section>
+	<section name="SmartImportWizard">
+		<item key="SmartImportRootWizardPage.STORE_HIDE_ALREADY_OPEN" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_CLOSE_IMPORTED" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
+		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
+		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="D:\Desenvolvimento\java_completo_udemy\demo-dao-jdbc"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy\javafx6"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy\javafx5"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy\javafx4"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy\javafx3"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy\javafx2"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy\javafx1"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy\jdbc6_transaction"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy\jdbc5_deleteData"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy\jdbc4_updateData"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy\jdbc3_insertingData"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy\jdbc2_rescuseData"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy\jdbc1_connecting"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy\jdbc"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy\javafx"/>
+			<item value="D:\Desenvolvimento\java_completo_udemy"/>
+			<item value="D:\Desenvolvimento\ws-eclipse\jdbc"/>
+			<item value="D:\Desenvolvimento\ws-eclipse"/>
+			<item value="D:\Desenvolvimento\ws-eclipse\curso_completo_java_udemy"/>
+			<item value="C:\Users\rsantos\Downloads\osworks-api"/>
+		</list>
+	</section>
+	<section name="org.eclipse.ui.dialogs.FilteredResourcesSelectionDialog">
+		<item key="ShowStatusLine" value="true"/>
+		<item key="History" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;&#x0D;&#x0A;&lt;History&gt;&#x0D;&#x0A;&lt;historyRootNode/&gt;&#x0D;&#x0A;&lt;/History&gt;"/>
+		<item key="ShowDerived" value="false"/>
+		<item key="FilterByLocation" value="false"/>
+		<item key="WorkingSet" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;&#x0D;&#x0A;&lt;workingSet workingSetName=&quot;&quot;/&gt;"/>
+		<section name="DialogBoundsSettings">
+			<item key="DIALOG_HEIGHT" value="500"/>
+			<item key="DIALOG_WIDTH" value="600"/>
+			<item key="DIALOG_X_ORIGIN" value="909"/>
+			<item key="DIALOG_Y_ORIGIN" value="332"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+	<section name="SaveAsDialogSettings">
+		<item key="DIALOG_X_ORIGIN" value="859"/>
+		<item key="DIALOG_Y_ORIGIN" value="235"/>
+		<item key="DIALOG_WIDTH" value="700"/>
+		<item key="DIALOG_HEIGHT" value="645"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+	</section>
+	<section name="ChooseWorkspaceDialogSettings">
+		<item key="DIALOG_X_ORIGIN" value="859"/>
+		<item key="DIALOG_Y_ORIGIN" value="415"/>
+	</section>
+	<section name="WORKBENCH_SETTINGS">
+		<list key="ENABLED_TRANSFERS">
+		</list>
+	</section>
+	<section name="CleanDialogSettings">
+		<item key="TOGGLE_SELECTED" value="false"/>
+		<item key="DIALOG_WIDTH" value="662"/>
+		<item key="DIALOG_HEIGHT" value="434"/>
+		<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+	</section>
+	<section name="org.eclipse.ui.internal.ide.dialogs.ProjectContentsLocationArea">
+		<item key="OUTSIDE_LOCATION" value="D:\Desenvolvimento\java_completo_udemy\jdbc"/>
+	</section>
+</section>

@@ -1,0 +1,13 @@
+INDEX VERSION 1.131+D:\Desenvolvimento\java_completo_udemy\.metadata\.plugins\org.eclipse.jdt.core
+916185572.index
+1332823265.index
+3444099391.index
+3867103116.index
+994140642.index
+1952135065.index
+955928454.index
+3817123268.index
+2207184820.index
+3701597351.index
+933942129.index
+2386523100.index

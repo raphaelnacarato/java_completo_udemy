@@ -1,0 +1,6 @@
+1615732051075	Rename resource 'V001__create-table-client'
+1615745049845	Rename resource 'create-table-service-order'
+1615745954915	Rename type 'OrderService'
+1615772223582	Rename resource 'create-table-comment.sql'
+1615772347001	Delete element
+1615774957289	Extract method 'search'
